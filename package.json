@@ -1,0 +1,22 @@
+{
+  "name": "bluetooth-thermal-printer-demo",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "tsc && vite build",
+    "sync": "npm run build && npx cap sync android",
+    "android": "npm run build && npx cap sync android && npx cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.3",
+    "@capacitor/cli": "7.4.3",
+    "@capacitor/core": "7.4.3",
+    "capacitor-thermal-printer": "0.2.5"
+  },
+  "devDependencies": {
+    "typescript": "5.9.2",
+    "vite": "7.1.4"
+  }
+}
